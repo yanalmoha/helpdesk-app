@@ -98,7 +98,7 @@ export default function App() {
         disabled={loading}
         onClick={() => setRetryKey((value) => value + 1)}
       >
-        إعادة المحاولة
+        إعادة المحاولة test test 
       </button>
       <div aria-busy={loading}>{content}</div>
     </main>
