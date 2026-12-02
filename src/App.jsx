@@ -13,7 +13,7 @@ function App() {
       {/* <header className="header">
         <h1>{appName}</h1>
       </header> */}
-
+      {/* yanal brunch 2 */}
       <Header title={totalTickets} subtitle="Your Support Dashboard" />
       <Panel title="Ticket Statistics" yanal="yanal">
         <h4>Total Tickets: {totalTickets}</h4>
